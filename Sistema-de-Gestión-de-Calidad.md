@@ -1,1 +1,0 @@
-Sistema de Gestión bajo la norma ISO9001:2015
